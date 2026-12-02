@@ -1,0 +1,3 @@
+[submodule "afsi"]
+	path = afsi
+	url = https://github.com/npuheart/afsi.git

@@ -1,0 +1,11 @@
+# Run outputs (keep committed inputs under */mesh and */reference_results)
+pca_mean_lv/full_cycle*/
+pca_mean_lv/smoke*/
+pca_mean_lv/*.log
+pca_mean_lv/jit-cache/
+sphere_eq44/full_T10*/
+sphere_eq44/smoke*/
+sphere_eq44/*.log
+sphere_eq44/*_exit_code.txt
+__pycache__/
+*.pyc
