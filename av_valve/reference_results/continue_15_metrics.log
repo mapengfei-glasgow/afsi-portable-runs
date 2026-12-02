@@ -1,0 +1,1082 @@
+[
+  {
+    "time_s": 0.025,
+    "central_median_displacement_mm": 0.012015970943120974,
+    "max_displacement_mm": 0.02020390477658391,
+    "mean_core_pressure_mmhg": {
+      "2.0": 0.28568108799525305,
+      "3.5": 0.26584528147052533,
+      "6.5": 0.18989746740534938,
+      "10.0": 0.13297012172988834
+    },
+    "pressure_drop_3p5_to_6p5_mmhg": 0.07594781406517595,
+    "flux_probe": {
+      "Q2_whole_box_flux_ml_s": 0.6139763485458904,
+      "Q2_z_cm": 4.265625,
+      "Q1_whole_box_flux_ml_s": 0.5686076040766195,
+      "Q1_z_cm": 4.265625
+    }
+  },
+  {
+    "time_s": 0.05,
+    "central_median_displacement_mm": 0.0736750056152736,
+    "max_displacement_mm": 0.1549937743005045,
+    "mean_core_pressure_mmhg": {
+      "2.0": 0.5773258212483774,
+      "3.5": 0.5480065455594657,
+      "6.5": 0.28169773258737624,
+      "10.0": 0.19740926293566113
+    },
+    "pressure_drop_3p5_to_6p5_mmhg": 0.26630881297208947,
+    "flux_probe": {
+      "Q2_whole_box_flux_ml_s": 1.806477166507082,
+      "Q2_z_cm": 4.265625,
+      "Q1_whole_box_flux_ml_s": 1.4063972153248656,
+      "Q1_z_cm": 4.265625
+    }
+  },
+  {
+    "time_s": 0.075,
+    "central_median_displacement_mm": 0.18771000015682077,
+    "max_displacement_mm": 0.5105249499972084,
+    "mean_core_pressure_mmhg": {
+      "2.0": 0.8660734770869096,
+      "3.5": 0.836440326875033,
+      "6.5": 0.28592897127564,
+      "10.0": 0.20018957383095162
+    },
+    "pressure_drop_3p5_to_6p5_mmhg": 0.550511355599393,
+    "flux_probe": {
+      "Q2_whole_box_flux_ml_s": 2.4370507443866702,
+      "Q2_z_cm": 4.265625,
+      "Q1_whole_box_flux_ml_s": 1.4023372984029698,
+      "Q1_z_cm": 4.265625
+    }
+  },
+  {
+    "time_s": 0.1,
+    "central_median_displacement_mm": 0.27260704884668996,
+    "max_displacement_mm": 1.6439783453010512,
+    "mean_core_pressure_mmhg": {
+      "2.0": 1.1126338169341508,
+      "3.5": 1.0677965702347918,
+      "6.5": 0.4210585521309494,
+      "10.0": 0.29474160183883685
+    },
+    "pressure_drop_3p5_to_6p5_mmhg": 0.6467380181038425,
+    "flux_probe": {
+      "Q2_whole_box_flux_ml_s": 2.879225304489842,
+      "Q2_z_cm": 4.265625,
+      "Q1_whole_box_flux_ml_s": 0.5255662309640112,
+      "Q1_z_cm": 4.265625
+    }
+  },
+  {
+    "time_s": 0.125,
+    "central_median_displacement_mm": 0.4287836415700994,
+    "max_displacement_mm": 2.6720373765438636,
+    "mean_core_pressure_mmhg": {
+      "2.0": 1.3255472659661072,
+      "3.5": 1.2659117191217426,
+      "6.5": 0.5815119993280202,
+      "10.0": 0.4076384471916989
+    },
+    "pressure_drop_3p5_to_6p5_mmhg": 0.6843997197937224,
+    "flux_probe": {
+      "Q2_whole_box_flux_ml_s": 3.3186404034550847,
+      "Q2_z_cm": 4.265625,
+      "Q1_whole_box_flux_ml_s": 6.487876686740326,
+      "Q1_z_cm": 4.265625
+    }
+  },
+  {
+    "time_s": 0.15,
+    "central_median_displacement_mm": 0.942571151906692,
+    "max_displacement_mm": 3.5656814446453082,
+    "mean_core_pressure_mmhg": {
+      "2.0": 1.5102473515298296,
+      "3.5": 1.4431023945559176,
+      "6.5": 0.6792563846814548,
+      "10.0": 0.47670363199053034
+    },
+    "pressure_drop_3p5_to_6p5_mmhg": 0.7638460098744628,
+    "flux_probe": {
+      "Q2_whole_box_flux_ml_s": 11.261324264283193,
+      "Q2_z_cm": 4.265625,
+      "Q1_whole_box_flux_ml_s": 12.209728319011331,
+      "Q1_z_cm": 4.265625
+    }
+  },
+  {
+    "time_s": 0.17500000000000002,
+    "central_median_displacement_mm": 1.8370900243148467,
+    "max_displacement_mm": 4.488300686112476,
+    "mean_core_pressure_mmhg": {
+      "2.0": 1.6702105336836661,
+      "3.5": 1.6065661156649695,
+      "6.5": 0.6625038611064823,
+      "10.0": 0.4606051967967667
+    },
+    "pressure_drop_3p5_to_6p5_mmhg": 0.9440622545584872,
+    "flux_probe": {
+      "Q2_whole_box_flux_ml_s": 16.959535783442263,
+      "Q2_z_cm": 4.265625,
+      "Q1_whole_box_flux_ml_s": 22.03339988763143,
+      "Q1_z_cm": 4.265625
+    }
+  },
+  {
+    "time_s": 0.2,
+    "central_median_displacement_mm": 2.956477463349478,
+    "max_displacement_mm": 5.578877656320338,
+    "mean_core_pressure_mmhg": {
+      "2.0": 1.7854649411773231,
+      "3.5": 1.734211712889753,
+      "6.5": 0.5793546610453422,
+      "10.0": 0.40488132126404053
+    },
+    "pressure_drop_3p5_to_6p5_mmhg": 1.1548570518444108,
+    "flux_probe": {
+      "Q2_whole_box_flux_ml_s": 20.930555844054908,
+      "Q2_z_cm": 4.265625,
+      "Q1_whole_box_flux_ml_s": 23.869911372328552,
+      "Q1_z_cm": 4.265625
+    }
+  },
+  {
+    "time_s": 0.225,
+    "central_median_displacement_mm": 4.056598554603012,
+    "max_displacement_mm": 6.464904494149112,
+    "mean_core_pressure_mmhg": {
+      "2.0": 1.8680794143244708,
+      "3.5": 1.8485022822087882,
+      "6.5": 0.39051138413180714,
+      "10.0": 0.2802966173706718
+    },
+    "pressure_drop_3p5_to_6p5_mmhg": 1.4579908980769811,
+    "flux_probe": {
+      "Q2_whole_box_flux_ml_s": 22.747938924160785,
+      "Q2_z_cm": 4.265625,
+      "Q1_whole_box_flux_ml_s": 23.386084649136194,
+      "Q1_z_cm": 4.265625
+    }
+  },
+  {
+    "time_s": 0.25,
+    "central_median_displacement_mm": 4.888887693920244,
+    "max_displacement_mm": 7.075202096421548,
+    "mean_core_pressure_mmhg": {
+      "2.0": 1.8782666123504188,
+      "3.5": 1.8693991699033496,
+      "6.5": 0.36740256434198104,
+      "10.0": 0.26973728035781136
+    },
+    "pressure_drop_3p5_to_6p5_mmhg": 1.5019966055613687,
+    "flux_probe": {
+      "Q2_whole_box_flux_ml_s": 28.064858034843454,
+      "Q2_z_cm": 4.265625,
+      "Q1_whole_box_flux_ml_s": 14.42773005871148,
+      "Q1_z_cm": 4.265625
+    }
+  },
+  {
+    "time_s": 0.275,
+    "central_median_displacement_mm": 5.326178353995093,
+    "max_displacement_mm": 7.396627405735834,
+    "mean_core_pressure_mmhg": {
+      "2.0": 1.8432881766233171,
+      "3.5": 1.8472191948932049,
+      "6.5": 0.2556918122773003,
+      "10.0": 0.25826505242790687
+    },
+    "pressure_drop_3p5_to_6p5_mmhg": 1.5915273826159044,
+    "flux_probe": {
+      "Q2_whole_box_flux_ml_s": 27.678988314142916,
+      "Q2_z_cm": 4.265625,
+      "Q1_whole_box_flux_ml_s": 24.73140281219501,
+      "Q1_z_cm": 4.265625
+    }
+  },
+  {
+    "time_s": 0.3,
+    "central_median_displacement_mm": 5.574299734788234,
+    "max_displacement_mm": 7.646085328431976,
+    "mean_core_pressure_mmhg": {
+      "2.0": 1.7774185774955533,
+      "3.5": 1.7939371757401397,
+      "6.5": 0.0937647977755052,
+      "10.0": 0.17053214190915011
+    },
+    "pressure_drop_3p5_to_6p5_mmhg": 1.7001723779646345,
+    "flux_probe": {
+      "Q2_whole_box_flux_ml_s": 28.88022575850383,
+      "Q2_z_cm": 4.265625,
+      "Q1_whole_box_flux_ml_s": 10.41566306543778,
+      "Q1_z_cm": 4.265625
+    }
+  },
+  {
+    "time_s": 0.325,
+    "central_median_displacement_mm": 5.743787299143387,
+    "max_displacement_mm": 7.847953191952954,
+    "mean_core_pressure_mmhg": {
+      "2.0": 1.6547527651366367,
+      "3.5": 1.682219598259893,
+      "6.5": 0.03192979334728574,
+      "10.0": 0.14248398658561637
+    },
+    "pressure_drop_3p5_to_6p5_mmhg": 1.6502898049126073,
+    "flux_probe": {
+      "Q2_whole_box_flux_ml_s": 31.903098419030634,
+      "Q2_z_cm": 4.265625,
+      "Q1_whole_box_flux_ml_s": 24.52914910500408,
+      "Q1_z_cm": 4.265625
+    }
+  },
+  {
+    "time_s": 0.35000000000000003,
+    "central_median_displacement_mm": 5.830057831690335,
+    "max_displacement_mm": 7.958879364079477,
+    "mean_core_pressure_mmhg": {
+      "2.0": 1.4899199924044013,
+      "3.5": 1.5296145114211268,
+      "6.5": 0.05184583707063955,
+      "10.0": 0.1065698722072369
+    },
+    "pressure_drop_3p5_to_6p5_mmhg": 1.4777686743504872,
+    "flux_probe": {
+      "Q2_whole_box_flux_ml_s": 30.02123758987547,
+      "Q2_z_cm": 4.265625,
+      "Q1_whole_box_flux_ml_s": 24.2581646452104,
+      "Q1_z_cm": 4.265625
+    }
+  },
+  {
+    "time_s": 0.375,
+    "central_median_displacement_mm": 5.865506455027688,
+    "max_displacement_mm": 7.989184307773165,
+    "mean_core_pressure_mmhg": {
+      "2.0": 1.2895064438964248,
+      "3.5": 1.3345574776027174,
+      "6.5": -0.0633724467084934,
+      "10.0": 0.08526036845135593
+    },
+    "pressure_drop_3p5_to_6p5_mmhg": 1.3979299243112107,
+    "flux_probe": {
+      "Q2_whole_box_flux_ml_s": 32.0087431905318,
+      "Q2_z_cm": 4.265625,
+      "Q1_whole_box_flux_ml_s": 41.519816821749,
+      "Q1_z_cm": 4.265625
+    }
+  },
+  {
+    "time_s": 0.4,
+    "central_median_displacement_mm": 5.8957234287778455,
+    "max_displacement_mm": 7.984671456310332,
+    "mean_core_pressure_mmhg": {
+      "2.0": 1.060215186831665,
+      "3.5": 1.116437079410814,
+      "6.5": -0.15933689626649208,
+      "10.0": 0.0307980799886195
+    },
+    "pressure_drop_3p5_to_6p5_mmhg": 1.275773975677306,
+    "flux_probe": {
+      "Q2_whole_box_flux_ml_s": 29.397677641708494,
+      "Q2_z_cm": 4.265625,
+      "Q1_whole_box_flux_ml_s": 27.90282982525728,
+      "Q1_z_cm": 4.265625
+    }
+  },
+  {
+    "time_s": 0.42500000000000004,
+    "central_median_displacement_mm": 5.906864698704302,
+    "max_displacement_mm": 8.027879969244305,
+    "mean_core_pressure_mmhg": {
+      "2.0": 0.8203386110672973,
+      "3.5": 0.8934407052485832,
+      "6.5": -0.264865355857416,
+      "10.0": -0.11248925972494453
+    },
+    "pressure_drop_3p5_to_6p5_mmhg": 1.1583060611059992,
+    "flux_probe": {
+      "Q2_whole_box_flux_ml_s": 30.10413861582293,
+      "Q2_z_cm": 4.265625,
+      "Q1_whole_box_flux_ml_s": 22.555531197387122,
+      "Q1_z_cm": 4.265625
+    }
+  },
+  {
+    "time_s": 0.45,
+    "central_median_displacement_mm": 5.922349504130188,
+    "max_displacement_mm": 8.02342320815228,
+    "mean_core_pressure_mmhg": {
+      "2.0": 0.5588107944905218,
+      "3.5": 0.6439484742660344,
+      "6.5": -0.4236320430795936,
+      "10.0": -0.19573982549506522
+    },
+    "pressure_drop_3p5_to_6p5_mmhg": 1.067580517345628,
+    "flux_probe": {
+      "Q2_whole_box_flux_ml_s": 29.205930950591824,
+      "Q2_z_cm": 4.265625,
+      "Q1_whole_box_flux_ml_s": 26.92783931275568,
+      "Q1_z_cm": 4.265625
+    }
+  },
+  {
+    "time_s": 0.47500000000000003,
+    "central_median_displacement_mm": 5.919698920392019,
+    "max_displacement_mm": 8.015347925089614,
+    "mean_core_pressure_mmhg": {
+      "2.0": 0.29005666085399834,
+      "3.5": 0.3808648280608741,
+      "6.5": -0.5224273950827582,
+      "10.0": -0.303902519563132
+    },
+    "pressure_drop_3p5_to_6p5_mmhg": 0.9032922231436322,
+    "flux_probe": {
+      "Q2_whole_box_flux_ml_s": 24.84224945106035,
+      "Q2_z_cm": 4.265625,
+      "Q1_whole_box_flux_ml_s": 22.55655837569577,
+      "Q1_z_cm": 4.265625
+    }
+  },
+  {
+    "time_s": 0.5,
+    "central_median_displacement_mm": 5.899991029863774,
+    "max_displacement_mm": 7.986312595051505,
+    "mean_core_pressure_mmhg": {
+      "2.0": 0.015130510142493619,
+      "3.5": 0.11099358018274162,
+      "6.5": -0.6644563744626414,
+      "10.0": -0.4151013244711448
+    },
+    "pressure_drop_3p5_to_6p5_mmhg": 0.775449954645383,
+    "flux_probe": {
+      "Q2_whole_box_flux_ml_s": 23.662136366145678,
+      "Q2_z_cm": 4.265625,
+      "Q1_whole_box_flux_ml_s": 19.753686485053784,
+      "Q1_z_cm": 4.265625
+    }
+  },
+  {
+    "time_s": 0.525,
+    "central_median_displacement_mm": 5.888446682415877,
+    "max_displacement_mm": 7.983238497172413,
+    "mean_core_pressure_mmhg": {
+      "2.0": -0.26530793390539426,
+      "3.5": -0.16863725015940806,
+      "6.5": -0.8028405527339194,
+      "10.0": -0.47718084597831195
+    },
+    "pressure_drop_3p5_to_6p5_mmhg": 0.6342033025745113,
+    "flux_probe": {
+      "Q2_whole_box_flux_ml_s": 20.995755970248563,
+      "Q2_z_cm": 4.265625,
+      "Q1_whole_box_flux_ml_s": 16.727575705803936,
+      "Q1_z_cm": 4.265625
+    }
+  },
+  {
+    "time_s": 0.55,
+    "central_median_displacement_mm": 5.849901658076234,
+    "max_displacement_mm": 7.948673591672669,
+    "mean_core_pressure_mmhg": {
+      "2.0": -0.5395642146862136,
+      "3.5": -0.4456441474600795,
+      "6.5": -0.877016908600667,
+      "10.0": -0.5370287642603458
+    },
+    "pressure_drop_3p5_to_6p5_mmhg": 0.4313727611405874,
+    "flux_probe": {
+      "Q2_whole_box_flux_ml_s": 13.25423390529937,
+      "Q2_z_cm": 4.265625,
+      "Q1_whole_box_flux_ml_s": 6.708546989703919,
+      "Q1_z_cm": 4.265625
+    }
+  },
+  {
+    "time_s": 0.5750000000000001,
+    "central_median_displacement_mm": 5.7784554993603185,
+    "max_displacement_mm": 7.84735299379836,
+    "mean_core_pressure_mmhg": {
+      "2.0": -0.8076034801987569,
+      "3.5": -0.7144599535868151,
+      "6.5": -0.8652488682116818,
+      "10.0": -0.5800102425505292
+    },
+    "pressure_drop_3p5_to_6p5_mmhg": 0.15078891462486665,
+    "flux_probe": {
+      "Q2_whole_box_flux_ml_s": 9.854979440971137,
+      "Q2_z_cm": 4.265625,
+      "Q1_whole_box_flux_ml_s": 3.1137421627294186,
+      "Q1_z_cm": 4.265625
+    }
+  },
+  {
+    "time_s": 0.6,
+    "central_median_displacement_mm": 5.662629920408828,
+    "max_displacement_mm": 7.71011529605686,
+    "mean_core_pressure_mmhg": {
+      "2.0": -1.0604786718749677,
+      "3.5": -0.9682205230547559,
+      "6.5": -0.9263319632687517,
+      "10.0": -0.6229044351987877
+    },
+    "pressure_drop_3p5_to_6p5_mmhg": -0.041888559786004254,
+    "flux_probe": {
+      "Q2_whole_box_flux_ml_s": 3.5226086458435,
+      "Q2_z_cm": 4.265625,
+      "Q1_whole_box_flux_ml_s": 2.058953152126567,
+      "Q1_z_cm": 4.265625
+    }
+  },
+  {
+    "time_s": 0.625,
+    "central_median_displacement_mm": 5.504273701576583,
+    "max_displacement_mm": 7.470049019191136,
+    "mean_core_pressure_mmhg": {
+      "2.0": -1.2911357826782748,
+      "3.5": -1.1980758625297356,
+      "6.5": -0.954616116395782,
+      "10.0": -0.6430605648191058
+    },
+    "pressure_drop_3p5_to_6p5_mmhg": -0.2434597461339536,
+    "flux_probe": {
+      "Q2_whole_box_flux_ml_s": -1.1714268759907713,
+      "Q2_z_cm": 4.265625,
+      "Q1_whole_box_flux_ml_s": -1.7237808305736166,
+      "Q1_z_cm": 4.265625
+    }
+  },
+  {
+    "time_s": 0.65,
+    "central_median_displacement_mm": 5.309390336085671,
+    "max_displacement_mm": 7.16808021296319,
+    "mean_core_pressure_mmhg": {
+      "2.0": -1.4849731587345159,
+      "3.5": -1.3876752614545889,
+      "6.5": -0.9954004367618265,
+      "10.0": -0.672585351511224
+    },
+    "pressure_drop_3p5_to_6p5_mmhg": -0.3922748246927623,
+    "flux_probe": {
+      "Q2_whole_box_flux_ml_s": -5.9832145126904175,
+      "Q2_z_cm": 4.265625,
+      "Q1_whole_box_flux_ml_s": 0.9083147522693875,
+      "Q1_z_cm": 4.265625
+    }
+  },
+  {
+    "time_s": 0.675,
+    "central_median_displacement_mm": 5.027426235215231,
+    "max_displacement_mm": 7.012785707964549,
+    "mean_core_pressure_mmhg": {
+      "2.0": -1.637341003047988,
+      "3.5": -1.537346939181006,
+      "6.5": -1.017069689091448,
+      "10.0": -0.6950055178908574
+    },
+    "pressure_drop_3p5_to_6p5_mmhg": -0.520277250089558,
+    "flux_probe": {
+      "Q2_whole_box_flux_ml_s": -13.02678441707119,
+      "Q2_z_cm": 4.265625,
+      "Q1_whole_box_flux_ml_s": -8.276445064038127,
+      "Q1_z_cm": 4.265625
+    }
+  },
+  {
+    "time_s": 0.7000000000000001,
+    "central_median_displacement_mm": 4.543824034114989,
+    "max_displacement_mm": 6.870841270724335,
+    "mean_core_pressure_mmhg": {
+      "2.0": -1.7628345782426138,
+      "3.5": -1.664086366217228,
+      "6.5": -1.0254506417987972,
+      "10.0": -0.7061881973328443
+    },
+    "pressure_drop_3p5_to_6p5_mmhg": -0.6386357244184309,
+    "flux_probe": {
+      "Q2_whole_box_flux_ml_s": -16.174665752918532,
+      "Q2_z_cm": 4.265625,
+      "Q1_whole_box_flux_ml_s": -8.462127976674754,
+      "Q1_z_cm": 4.265625
+    }
+  },
+  {
+    "time_s": 0.7250000000000001,
+    "central_median_displacement_mm": 3.7311888981147048,
+    "max_displacement_mm": 6.504691302861517,
+    "mean_core_pressure_mmhg": {
+      "2.0": -1.8403988068942347,
+      "3.5": -1.7517538562518966,
+      "6.5": -0.9624428557032012,
+      "10.0": -0.6705807074876218
+    },
+    "pressure_drop_3p5_to_6p5_mmhg": -0.7893110005486954,
+    "flux_probe": {
+      "Q2_whole_box_flux_ml_s": -22.48945166226337,
+      "Q2_z_cm": 4.265625,
+      "Q1_whole_box_flux_ml_s": -17.544356246430194,
+      "Q1_z_cm": 4.265625
+    }
+  },
+  {
+    "time_s": 0.75,
+    "central_median_displacement_mm": 2.3710393747671206,
+    "max_displacement_mm": 6.174880380674349,
+    "mean_core_pressure_mmhg": {
+      "2.0": -1.8693601802244275,
+      "3.5": -1.7867046702199134,
+      "6.5": -0.9178910665764842,
+      "10.0": -0.6464546470726257
+    },
+    "pressure_drop_3p5_to_6p5_mmhg": -0.8688136036434292,
+    "flux_probe": {
+      "Q2_whole_box_flux_ml_s": -27.665189059764586,
+      "Q2_z_cm": 4.265625,
+      "Q1_whole_box_flux_ml_s": -42.9296177199347,
+      "Q1_z_cm": 4.265625
+    }
+  },
+  {
+    "time_s": 0.775,
+    "central_median_displacement_mm": 0.815700449141069,
+    "max_displacement_mm": 6.6367605798210825,
+    "mean_core_pressure_mmhg": {
+      "2.0": -1.9191183155800229,
+      "3.5": -1.8981706823178248,
+      "6.5": -0.5840703738034655,
+      "10.0": -0.42227707867389835
+    },
+    "pressure_drop_3p5_to_6p5_mmhg": -1.3141003085143592,
+    "flux_probe": {
+      "Q2_whole_box_flux_ml_s": -32.63106568140702,
+      "Q2_z_cm": 4.265625,
+      "Q1_whole_box_flux_ml_s": 16.248497655128613,
+      "Q1_z_cm": 4.265625
+    }
+  },
+  {
+    "time_s": 0.8,
+    "central_median_displacement_mm": 1.2777226854194914,
+    "max_displacement_mm": 7.190396361542806,
+    "mean_core_pressure_mmhg": {
+      "2.0": -2.2598889516663188,
+      "3.5": -2.512743573202679,
+      "6.5": 1.7631557705102237,
+      "10.0": 1.2245005564726628
+    },
+    "pressure_drop_3p5_to_6p5_mmhg": -4.2758993437129025,
+    "flux_probe": {
+      "Q2_whole_box_flux_ml_s": -17.903742024473257,
+      "Q2_z_cm": 4.265625,
+      "Q1_whole_box_flux_ml_s": -2.1982449421167978,
+      "Q1_z_cm": 4.265625
+    }
+  },
+  {
+    "time_s": 0.8250000000000001,
+    "central_median_displacement_mm": 1.8323387096130732,
+    "max_displacement_mm": 6.214506242000754,
+    "mean_core_pressure_mmhg": {
+      "2.0": -2.4714616614159413,
+      "3.5": -2.8880960907929167,
+      "6.5": 3.255693367750438,
+      "10.0": 2.2793633839626573
+    },
+    "pressure_drop_3p5_to_6p5_mmhg": -6.143789458543354,
+    "flux_probe": {
+      "Q2_whole_box_flux_ml_s": -4.517387814505853,
+      "Q2_z_cm": 4.265625,
+      "Q1_whole_box_flux_ml_s": 25.610861564391744,
+      "Q1_z_cm": 4.265625
+    }
+  },
+  {
+    "time_s": 0.8500000000000001,
+    "central_median_displacement_mm": 1.5153584430450628,
+    "max_displacement_mm": 5.313375689794552,
+    "mean_core_pressure_mmhg": {
+      "2.0": -2.2881593604556163,
+      "3.5": -2.5609364037804703,
+      "6.5": 1.9490182701876815,
+      "10.0": 1.3816211168224815
+    },
+    "pressure_drop_3p5_to_6p5_mmhg": -4.509954673968152,
+    "flux_probe": {
+      "Q2_whole_box_flux_ml_s": 22.016357929308924,
+      "Q2_z_cm": 4.265625,
+      "Q1_whole_box_flux_ml_s": 36.24008533976145,
+      "Q1_z_cm": 4.265625
+    }
+  },
+  {
+    "time_s": 0.875,
+    "central_median_displacement_mm": 0.7331369520810032,
+    "max_displacement_mm": 5.048768352749287,
+    "mean_core_pressure_mmhg": {
+      "2.0": -1.977751583205396,
+      "3.5": -2.007840378636023,
+      "6.5": -0.199880400214768,
+      "10.0": -0.12796924296393927
+    },
+    "pressure_drop_3p5_to_6p5_mmhg": -1.8079599784212548,
+    "flux_probe": {
+      "Q2_whole_box_flux_ml_s": 34.11012948225544,
+      "Q2_z_cm": 4.265625,
+      "Q1_whole_box_flux_ml_s": 52.34795425455229,
+      "Q1_z_cm": 4.265625
+    }
+  },
+  {
+    "time_s": 0.9,
+    "central_median_displacement_mm": 0.2492632245262508,
+    "max_displacement_mm": 4.651202916913808,
+    "mean_core_pressure_mmhg": {
+      "2.0": -1.8333006626850696,
+      "3.5": -1.719150108941739,
+      "6.5": -1.1536619672662645,
+      "10.0": -0.805057052356676
+    },
+    "pressure_drop_3p5_to_6p5_mmhg": -0.5654881416754745,
+    "flux_probe": {
+      "Q2_whole_box_flux_ml_s": 10.022926281193918,
+      "Q2_z_cm": 4.265625,
+      "Q1_whole_box_flux_ml_s": 20.633373173766955,
+      "Q1_z_cm": 4.265625
+    }
+  },
+  {
+    "time_s": 0.925,
+    "central_median_displacement_mm": 0.19584157120283527,
+    "max_displacement_mm": 4.609777013618836,
+    "mean_core_pressure_mmhg": {
+      "2.0": -1.8326994521694517,
+      "3.5": -1.7149671105787603,
+      "6.5": -1.1581420931364383,
+      "10.0": -0.8090450455080249
+    },
+    "pressure_drop_3p5_to_6p5_mmhg": -0.5568250174423219,
+    "flux_probe": {
+      "Q2_whole_box_flux_ml_s": 1.9842601857739426,
+      "Q2_z_cm": 4.265625,
+      "Q1_whole_box_flux_ml_s": 10.107699962154939,
+      "Q1_z_cm": 4.265625
+    }
+  },
+  {
+    "time_s": 0.9500000000000001,
+    "central_median_displacement_mm": 0.39506416304456476,
+    "max_displacement_mm": 4.5317377749389305,
+    "mean_core_pressure_mmhg": {
+      "2.0": -1.9046295933147108,
+      "3.5": -1.8426423635966394,
+      "6.5": -0.641061879950134,
+      "10.0": -0.44972207861481156
+    },
+    "pressure_drop_3p5_to_6p5_mmhg": -1.2015804836465054,
+    "flux_probe": {
+      "Q2_whole_box_flux_ml_s": -6.022693095827137,
+      "Q2_z_cm": 4.265625,
+      "Q1_whole_box_flux_ml_s": 1.1681749121866307,
+      "Q1_z_cm": 4.265625
+    }
+  },
+  {
+    "time_s": 0.9750000000000001,
+    "central_median_displacement_mm": 0.7230036055627378,
+    "max_displacement_mm": 4.665061428698926,
+    "mean_core_pressure_mmhg": {
+      "2.0": -2.0097493003512255,
+      "3.5": -2.0253848908551406,
+      "6.5": 0.11494434462489829,
+      "10.0": 0.07932160727801624
+    },
+    "pressure_drop_3p5_to_6p5_mmhg": -2.140329235480039,
+    "flux_probe": {
+      "Q2_whole_box_flux_ml_s": 1.5675131523572774,
+      "Q2_z_cm": 4.265625,
+      "Q1_whole_box_flux_ml_s": 1.8387661745095834,
+      "Q1_z_cm": 4.265625
+    }
+  },
+  {
+    "time_s": 1.0,
+    "central_median_displacement_mm": 0.9647755690586481,
+    "max_displacement_mm": 4.68319604077238,
+    "mean_core_pressure_mmhg": {
+      "2.0": -2.0935567889359086,
+      "3.5": -2.1651209430114413,
+      "6.5": 0.6597962141332562,
+      "10.0": 0.461957778363044
+    },
+    "pressure_drop_3p5_to_6p5_mmhg": -2.8249171571446974,
+    "flux_probe": {
+      "Q2_whole_box_flux_ml_s": 10.317515039088137,
+      "Q2_z_cm": 4.265625,
+      "Q1_whole_box_flux_ml_s": 5.599662630175291,
+      "Q1_z_cm": 4.265625
+    }
+  },
+  {
+    "time_s": 1.0250000000000001,
+    "central_median_displacement_mm": 0.9817814736240036,
+    "max_displacement_mm": 4.625992621087586,
+    "mean_core_pressure_mmhg": {
+      "2.0": -2.0886907878882783,
+      "3.5": -2.1628037472218424,
+      "6.5": 0.6148377208538308,
+      "10.0": 0.43125803655640044
+    },
+    "pressure_drop_3p5_to_6p5_mmhg": -2.7776414680756734,
+    "flux_probe": {
+      "Q2_whole_box_flux_ml_s": 15.776866175520288,
+      "Q2_z_cm": 4.265625,
+      "Q1_whole_box_flux_ml_s": 9.516655262102743,
+      "Q1_z_cm": 4.265625
+    }
+  },
+  {
+    "time_s": 1.05,
+    "central_median_displacement_mm": 0.8620657308332792,
+    "max_displacement_mm": 4.500875708206011,
+    "mean_core_pressure_mmhg": {
+      "2.0": -2.041800821327115,
+      "3.5": -2.084528888525075,
+      "6.5": 0.28755311177333825,
+      "10.0": 0.2016905385635402
+    },
+    "pressure_drop_3p5_to_6p5_mmhg": -2.372082000298413,
+    "flux_probe": {
+      "Q2_whole_box_flux_ml_s": 16.13836393934171,
+      "Q2_z_cm": 4.265625,
+      "Q1_whole_box_flux_ml_s": 30.89986296949428,
+      "Q1_z_cm": 4.265625
+    }
+  },
+  {
+    "time_s": 1.075,
+    "central_median_displacement_mm": 0.7107734557041145,
+    "max_displacement_mm": 4.3063166208136225,
+    "mean_core_pressure_mmhg": {
+      "2.0": -1.9914667256431982,
+      "3.5": -1.9916574350244185,
+      "6.5": -0.06320768766562694,
+      "10.0": -0.04410606600750754
+    },
+    "pressure_drop_3p5_to_6p5_mmhg": -1.9284497473587916,
+    "flux_probe": {
+      "Q2_whole_box_flux_ml_s": 16.65983400369554,
+      "Q2_z_cm": 4.265625,
+      "Q1_whole_box_flux_ml_s": 23.34754772697754,
+      "Q1_z_cm": 4.265625
+    }
+  },
+  {
+    "time_s": 1.1,
+    "central_median_displacement_mm": 0.6027308037565984,
+    "max_displacement_mm": 4.286585916084268,
+    "mean_core_pressure_mmhg": {
+      "2.0": -1.9565481755451661,
+      "3.5": -1.9295793601305289,
+      "6.5": -0.30617612341809985,
+      "10.0": -0.2144380937125757
+    },
+    "pressure_drop_3p5_to_6p5_mmhg": -1.623403236712429,
+    "flux_probe": {
+      "Q2_whole_box_flux_ml_s": 13.83273589199982,
+      "Q2_z_cm": 4.265625,
+      "Q1_whole_box_flux_ml_s": 17.388899462289608,
+      "Q1_z_cm": 4.265625
+    }
+  },
+  {
+    "time_s": 1.125,
+    "central_median_displacement_mm": 0.5946593005811264,
+    "max_displacement_mm": 4.223091085572412,
+    "mean_core_pressure_mmhg": {
+      "2.0": -1.9574631599957197,
+      "3.5": -1.930302729234659,
+      "6.5": -0.30327259967060854,
+      "10.0": -0.21261279373090358
+    },
+    "pressure_drop_3p5_to_6p5_mmhg": -1.6270301295640506,
+    "flux_probe": {
+      "Q2_whole_box_flux_ml_s": 7.5001113607822205,
+      "Q2_z_cm": 4.265625,
+      "Q1_whole_box_flux_ml_s": 3.928717793353995,
+      "Q1_z_cm": 4.265625
+    }
+  },
+  {
+    "time_s": 1.1500000000000001,
+    "central_median_displacement_mm": 0.6689350643584833,
+    "max_displacement_mm": 4.059378783388297,
+    "mean_core_pressure_mmhg": {
+      "2.0": -1.9843983873936604,
+      "3.5": -1.9752167425768878,
+      "6.5": -0.11965319339019503,
+      "10.0": -0.08388197090761941
+    },
+    "pressure_drop_3p5_to_6p5_mmhg": -1.8555635491866929,
+    "flux_probe": {
+      "Q2_whole_box_flux_ml_s": 4.8596648918453,
+      "Q2_z_cm": 4.265625,
+      "Q1_whole_box_flux_ml_s": 3.6779498968700417,
+      "Q1_z_cm": 4.265625
+    }
+  },
+  {
+    "time_s": 1.175,
+    "central_median_displacement_mm": 0.7658035259519715,
+    "max_displacement_mm": 3.931924111773842,
+    "mean_core_pressure_mmhg": {
+      "2.0": -2.0154137426058614,
+      "3.5": -2.029738994455393,
+      "6.5": 0.0977945295320402,
+      "10.0": 0.06855102486639039
+    },
+    "pressure_drop_3p5_to_6p5_mmhg": -2.1275335239874336,
+    "flux_probe": {
+      "Q2_whole_box_flux_ml_s": 7.049173351412501,
+      "Q2_z_cm": 4.265625,
+      "Q1_whole_box_flux_ml_s": -1.9937993417408724,
+      "Q1_z_cm": 4.265625
+    }
+  },
+  {
+    "time_s": 1.2,
+    "central_median_displacement_mm": 0.8108672669912386,
+    "max_displacement_mm": 3.762786866609869,
+    "mean_core_pressure_mmhg": {
+      "2.0": -2.0272269775565497,
+      "3.5": -2.0521952261866696,
+      "6.5": 0.18292066263417542,
+      "10.0": 0.12829300101931043
+    },
+    "pressure_drop_3p5_to_6p5_mmhg": -2.235115888820845,
+    "flux_probe": {
+      "Q2_whole_box_flux_ml_s": 10.849774653985968,
+      "Q2_z_cm": 4.265625,
+      "Q1_whole_box_flux_ml_s": 5.025472647594705,
+      "Q1_z_cm": 4.265625
+    }
+  },
+  {
+    "time_s": 1.225,
+    "central_median_displacement_mm": 0.7980824223653178,
+    "max_displacement_mm": 3.5763063210945294,
+    "mean_core_pressure_mmhg": {
+      "2.0": -2.019999449859131,
+      "3.5": -2.0408259418677774,
+      "6.5": 0.13448949868128576,
+      "10.0": 0.09434730248458346
+    },
+    "pressure_drop_3p5_to_6p5_mmhg": -2.1753154405490633,
+    "flux_probe": {
+      "Q2_whole_box_flux_ml_s": 13.267233872611891,
+      "Q2_z_cm": 4.265625,
+      "Q1_whole_box_flux_ml_s": 10.71441299483149,
+      "Q1_z_cm": 4.265625
+    }
+  },
+  {
+    "time_s": 1.25,
+    "central_median_displacement_mm": 0.756764171537917,
+    "max_displacement_mm": 3.3544568631774903,
+    "mean_core_pressure_mmhg": {
+      "2.0": -2.0044299246570136,
+      "3.5": -2.0130423103070627,
+      "6.5": 0.02707093783458631,
+      "10.0": 0.019002726007646596
+    },
+    "pressure_drop_3p5_to_6p5_mmhg": -2.040113248141649,
+    "flux_probe": {
+      "Q2_whole_box_flux_ml_s": 13.633111274808323,
+      "Q2_z_cm": 4.265625,
+      "Q1_whole_box_flux_ml_s": 11.813867184594594,
+      "Q1_z_cm": 4.265625
+    }
+  },
+  {
+    "time_s": 1.2750000000000001,
+    "central_median_displacement_mm": 0.7178512480440915,
+    "max_displacement_mm": 3.050111493718788,
+    "mean_core_pressure_mmhg": {
+      "2.0": -1.9918407480085807,
+      "3.5": -1.9905242622521602,
+      "6.5": -0.06036843325367956,
+      "10.0": -0.04234955481771451
+    },
+    "pressure_drop_3p5_to_6p5_mmhg": -1.9301558289984806,
+    "flux_probe": {
+      "Q2_whole_box_flux_ml_s": 12.450372328470278,
+      "Q2_z_cm": 4.265625,
+      "Q1_whole_box_flux_ml_s": 11.413362513071261,
+      "Q1_z_cm": 4.265625
+    }
+  },
+  {
+    "time_s": 1.3,
+    "central_median_displacement_mm": 0.706117425013816,
+    "max_displacement_mm": 2.677389534324583,
+    "mean_core_pressure_mmhg": {
+      "2.0": -1.9889530025024442,
+      "3.5": -1.9858238029658057,
+      "6.5": -0.081082985196884,
+      "10.0": -0.05686250202505887
+    },
+    "pressure_drop_3p5_to_6p5_mmhg": -1.9047408177689218,
+    "flux_probe": {
+      "Q2_whole_box_flux_ml_s": 10.205265782576816,
+      "Q2_z_cm": 4.265625,
+      "Q1_whole_box_flux_ml_s": 11.35440242261518,
+      "Q1_z_cm": 4.265625
+    }
+  },
+  {
+    "time_s": 1.325,
+    "central_median_displacement_mm": 0.7204328638935151,
+    "max_displacement_mm": 2.369155847848145,
+    "mean_core_pressure_mmhg": {
+      "2.0": -1.9939727104125695,
+      "3.5": -1.993702595619199,
+      "6.5": -0.04665388141595107,
+      "10.0": -0.032724857355188534
+    },
+    "pressure_drop_3p5_to_6p5_mmhg": -1.9470487142032478,
+    "flux_probe": {
+      "Q2_whole_box_flux_ml_s": 8.810266258745674,
+      "Q2_z_cm": 4.265625,
+      "Q1_whole_box_flux_ml_s": 6.802713189481437,
+      "Q1_z_cm": 4.265625
+    }
+  },
+  {
+    "time_s": 1.35,
+    "central_median_displacement_mm": 0.7452730357903206,
+    "max_displacement_mm": 2.2525002994178314,
+    "mean_core_pressure_mmhg": {
+      "2.0": -2.0015504142795923,
+      "3.5": -2.0069492536137115,
+      "6.5": 0.006232589871849688,
+      "10.0": 0.004339292455478479
+    },
+    "pressure_drop_3p5_to_6p5_mmhg": -2.0131818434855613,
+    "flux_probe": {
+      "Q2_whole_box_flux_ml_s": 9.044053749281128,
+      "Q2_z_cm": 4.265625,
+      "Q1_whole_box_flux_ml_s": 5.696614586166444,
+      "Q1_z_cm": 4.265625
+    }
+  },
+  {
+    "time_s": 1.375,
+    "central_median_displacement_mm": 0.7635184249704701,
+    "max_displacement_mm": 2.205007034782448,
+    "mean_core_pressure_mmhg": {
+      "2.0": -2.0065584205649403,
+      "3.5": -2.016352110765763,
+      "6.5": 0.04173457282084877,
+      "10.0": 0.0292148252139219
+    },
+    "pressure_drop_3p5_to_6p5_mmhg": -2.058086683586612,
+    "flux_probe": {
+      "Q2_whole_box_flux_ml_s": 10.521399369702287,
+      "Q2_z_cm": 4.265625,
+      "Q1_whole_box_flux_ml_s": 10.621605537785346,
+      "Q1_z_cm": 4.265625
+    }
+  },
+  {
+    "time_s": 1.4000000000000001,
+    "central_median_displacement_mm": 0.7667756144201221,
+    "max_displacement_mm": 2.161480732030805,
+    "mean_core_pressure_mmhg": {
+      "2.0": -2.0066190774368073,
+      "3.5": -2.0164225699122134,
+      "6.5": 0.04292951099471916,
+      "10.0": 0.030043689571732403
+    },
+    "pressure_drop_3p5_to_6p5_mmhg": -2.0593520809069323,
+    "flux_probe": {
+      "Q2_whole_box_flux_ml_s": 11.642757518706922,
+      "Q2_z_cm": 4.265625,
+      "Q1_whole_box_flux_ml_s": 11.962282818284553,
+      "Q1_z_cm": 4.265625
+    }
+  },
+  {
+    "time_s": 1.425,
+    "central_median_displacement_mm": 0.7578096987231151,
+    "max_displacement_mm": 2.1492050553983826,
+    "mean_core_pressure_mmhg": {
+      "2.0": -2.0028382740521145,
+      "3.5": -2.0096482657723533,
+      "6.5": 0.017079099524947617,
+      "10.0": 0.011911500259670848
+    },
+    "pressure_drop_3p5_to_6p5_mmhg": -2.026727365297301,
+    "flux_probe": {
+      "Q2_whole_box_flux_ml_s": 11.706976644509233,
+      "Q2_z_cm": 4.265625,
+      "Q1_whole_box_flux_ml_s": 10.922139256766693,
+      "Q1_z_cm": 4.265625
+    }
+  },
+  {
+    "time_s": 1.4500000000000002,
+    "central_median_displacement_mm": 0.7472407940019443,
+    "max_displacement_mm": 2.149966570089721,
+    "mean_core_pressure_mmhg": {
+      "2.0": -1.9989393853203474,
+      "3.5": -2.0027928578817313,
+      "6.5": -0.00976168568777565,
+      "10.0": -0.006927188239028538
+    },
+    "pressure_drop_3p5_to_6p5_mmhg": -1.9930311721939558,
+    "flux_probe": {
+      "Q2_whole_box_flux_ml_s": 11.409795878080672,
+      "Q2_z_cm": 4.265625,
+      "Q1_whole_box_flux_ml_s": 9.199395746910955,
+      "Q1_z_cm": 4.265625
+    }
+  },
+  {
+    "time_s": 1.475,
+    "central_median_displacement_mm": 0.7424365248606772,
+    "max_displacement_mm": 2.157965463592028,
+    "mean_core_pressure_mmhg": {
+      "2.0": -1.9972398671349842,
+      "3.5": -1.9997582786795245,
+      "6.5": -0.021558037202284257,
+      "10.0": -0.01519984829878482
+    },
+    "pressure_drop_3p5_to_6p5_mmhg": -1.9782002414772402,
+    "flux_probe": {
+      "Q2_whole_box_flux_ml_s": 11.138132944810133,
+      "Q2_z_cm": 4.265625,
+      "Q1_whole_box_flux_ml_s": 7.247524100770425,
+      "Q1_z_cm": 4.265625
+    }
+  },
+  {
+    "time_s": 1.5,
+    "central_median_displacement_mm": 0.7444637523754141,
+    "max_displacement_mm": 2.155763948358395,
+    "mean_core_pressure_mmhg": {
+      "2.0": -1.9978807937763743,
+      "3.5": -2.0006461822285706,
+      "6.5": -0.017142797175112086,
+      "10.0": -0.012101871288217369
+    },
+    "pressure_drop_3p5_to_6p5_mmhg": -1.9835033850534585,
+    "flux_probe": {
+      "Q2_whole_box_flux_ml_s": 10.644026966993264,
+      "Q2_z_cm": 4.265625,
+      "Q1_whole_box_flux_ml_s": 6.675269621882961,
+      "Q1_z_cm": 4.265625
+    }
+  }
+]

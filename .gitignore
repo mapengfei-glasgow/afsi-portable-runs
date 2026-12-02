@@ -9,3 +9,9 @@ sphere_eq44/*.log
 sphere_eq44/*_exit_code.txt
 __pycache__/
 *.pyc
+av_valve/afsi/afsic/build/
+av_valve/afsi/afsic/src/afsic/afsic_ext*.so
+av_valve/full*/
+av_valve/smoke*/
+av_valve/*.log
+av_valve/jit-cache/
